@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A little goodbye</title>
+<meta name="claude:search" content="A small goodbye card you open by tapping an envelope. It shows a short, kind farewell note on a soft, simple page.">
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#dcebff;--paper:#fff;--ink:#2b3256;--accent:#ff8fab;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c2140;--paper:#2c325a;--ink:#f1f3ff;--accent:#d9537a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c2140;--paper:#2c325a;--ink:#f1f3ff;--accent:#d9537a;color-scheme:dark}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:1.35rem/1.5 Gaegu,cursive;display:grid;place-items:center}
+main{background:var(--paper);width:min(86%,22rem);padding:2rem 1.5rem;border-radius:1.5rem 1.5rem .3rem 1.5rem;text-align:center}
+summary{list-style:none;cursor:pointer;font-size:1.6rem}
+summary::-webkit-details-marker{display:none}
+summary span{display:block;font-size:5rem}
+h1{font-size:2rem;margin:.5rem 0}
+.heart{color:var(--accent);font-size:2.5rem}
+</style>
+</head>
+<body>
+<main>
+<details>
+<summary><span>💌</span>Tap to open</summary>
+<h1>Bye for now, and for real</h1>
+<p>Thank you for the laughs and the good parts. I’m glad they happened.</p>
+<p>I hope life is kind to you. I’m going to go be kind to me, too, yk.</p>
+<div class="heart">♥</div>
+</details>
+</main>
+</body>
+</html>
